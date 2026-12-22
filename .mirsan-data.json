@@ -1,0 +1,132 @@
+{
+  "products": [
+    {
+      "slug": "relaxed-tailored-pants-white",
+      "name": "Relaxed Tailored Pants - White",
+      "category": "trousers",
+      "color": "White",
+      "price": 2995,
+      "compareAtPrice": 5990,
+      "description": "Crafted from breathable cotton-linen blend with a relaxed tailored silhouette, elasticated drawstring waist, and side pockets. Effortless comfort for everyday smart-casual wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/images/trouser-white.png"
+      ],
+      "inStock": true,
+      "featured": true,
+      "id": "prod_1",
+      "createdAt": "2026-12-22T06:00:35.105Z"
+    },
+    {
+      "slug": "relaxed-tailored-pants-sand-beige",
+      "name": "Relaxed Tailored Pants - Sand Beige",
+      "category": "trousers",
+      "color": "Sand Beige",
+      "price": 3495,
+      "compareAtPrice": 5990,
+      "description": "Our signature relaxed tailored trouser in warm Sand Beige. Designed with a clean drape, concealed drawstring, and soft-touch finish.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/images/trouser-beige.png"
+      ],
+      "inStock": true,
+      "featured": true,
+      "id": "prod_2",
+      "createdAt": "2026-12-22T05:00:35.107Z"
+    },
+    {
+      "slug": "deep-steel-blue-slim-fit-dress-pants",
+      "name": "Deep Steel Blue Slim-Fit Dress Pants",
+      "category": "dress-pants",
+      "color": "Deep Steel Blue",
+      "price": 4250,
+      "compareAtPrice": null,
+      "description": "Precision-tailored slim-fit dress pants in Deep Steel Blue. Features a structured waistband, crisp front crease, and wrinkle-resistant suiting fabric.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "images": [
+        "/images/dress-steel-blue.png"
+      ],
+      "inStock": true,
+      "featured": true,
+      "id": "prod_3",
+      "createdAt": "2026-12-22T04:00:35.108Z"
+    },
+    {
+      "slug": "slate-grey-slim-fit-dress-pants",
+      "name": "Slate Grey Slim-Fit Dress Pants",
+      "category": "dress-pants",
+      "color": "Slate Grey",
+      "price": 4250,
+      "compareAtPrice": null,
+      "description": "Versatile Slate Grey slim-fit dress pants tailored for boardroom meetings and formal evenings. Breathable stretch-wool blend for all-day movement.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "images": [
+        "/images/dress-slate-grey.png"
+      ],
+      "inStock": true,
+      "featured": true,
+      "id": "prod_4",
+      "createdAt": "2026-12-22T03:00:35.108Z"
+    },
+    {
+      "slug": "dark-charcoal-slim-fit-dress-pants",
+      "name": "Dark Charcoal Slim-Fit Dress Pants",
+      "category": "dress-pants",
+      "color": "Dark Charcoal",
+      "price": 4250,
+      "compareAtPrice": 4950,
+      "description": "Timeless Dark Charcoal slim-fit dress pants with a modern tapered leg, horn-style button closure, and fine twill texture.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "images": [
+        "/images/dress-charcoal.png"
+      ],
+      "inStock": true,
+      "featured": true,
+      "id": "prod_5",
+      "createdAt": "2026-12-22T02:00:35.108Z"
+    }
+  ],
+  "orders": [],
+  "cartEvents": [
+    {
+      "productId": "prod_4",
+      "productName": "Slate Grey Slim-Fit Dress Pants",
+      "color": "Slate Grey",
+      "size": "30",
+      "price": 4250,
+      "quantity": 1,
+      "id": "CART-573764",
+      "createdAt": "2026-12-22T06:22:53.764Z"
+    }
+  ]
+}
